@@ -1,6 +1,6 @@
 **Quick connection : ** cyberghostvpn --country-code [ ] --connect
 
-**Get country-code list :** cyberghostvpn --country-code [ ] --connect
+**Get country-code list :** cyberghostvpn --traffic --country-code 
 
 **To view the full list of available commands :** cyberghostvpn --help
 
