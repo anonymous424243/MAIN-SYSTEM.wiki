@@ -1,1 +1,3 @@
-Check Current IP Address
+**Check A Meaning Of A Word**
+`dict (WORD)`
+
