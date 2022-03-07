@@ -3,7 +3,8 @@
 `cd i3 `
 `gedit config`
 
-To Access Xresources file
+**To Access Xresources file**
+`gedit .Xresources`
 
 **to reload Xresources**
 `xrdb ~/.Xresources`
