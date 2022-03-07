@@ -3,3 +3,6 @@
 
 **Open Mapping Software**
 `maps`
+
+**Get Whois Info On A Website**
+whois (ip/host)
