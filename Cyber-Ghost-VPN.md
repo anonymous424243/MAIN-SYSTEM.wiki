@@ -1,15 +1,15 @@
 
 **### To Connect Quick**
-`**sudo cyberghostvpn --traffic --country-code (country code) --connect **`
+`**sudo cyberghostvpn --traffic --country-code (country code) --connect**`
 
 **### to view list of country connections**
-**`sudo cyberghostvpn --traffic --country-code`**
+`**sudo cyberghostvpn --traffic --country-code**`
 
-**###To View Server Locations Within A Country**
-`sudo cyberghostvpn --traffic --country-code (COUNTRY CODE)`
+**### To View Server Locations Within A Country**
+`**sudo cyberghostvpn --traffic --country-code (COUNTRY CODE)**`
 
 **### To View All Server In The City**
-**`sudo cyberghostvpn --traffic --country-code (COUNTRY CODE) --city "(CITY NAME)"`**
+`**sudo cyberghostvpn --traffic --country-code (COUNTRY CODE) --city "(CITY NAME)"**`
 
 **### To Connect To The Server**
-**`sudo cyberghostvpn --traffic --country-code (COUNTRY CODE) --city "New York" --server (SERVER NAME) --connect`**
+`**sudo cyberghostvpn --traffic --country-code (COUNTRY CODE) --city "New York" --server (SERVER NAME) --connect**`
