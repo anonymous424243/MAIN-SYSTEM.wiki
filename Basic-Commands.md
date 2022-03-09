@@ -9,3 +9,11 @@ whois (ip/host)
 
 **Webcam Viewer **
 `kamoso`
+
+**### Trace IP**
+
+**My IP**
+**`trace -m `**
+
+**Targets IP**
+**`trace -t (TARGETS IP)`**
