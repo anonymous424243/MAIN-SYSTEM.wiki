@@ -1,0 +1,2 @@
+### To Start Metasploit
+`msfconsole`
