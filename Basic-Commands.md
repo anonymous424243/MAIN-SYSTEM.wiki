@@ -19,11 +19,25 @@ whois (ip/host)
 `trace -t (TARGETS IP)`
 
 
-`pwd` - shows working DIR
-`cd` - current DIR
-`ls`- list files in DIR
-`mkdir`- MAKE NEW DIR
-`rmdir`- removes empty DIR
-`rm -r` (file)- removes file from system
-`alias`- shows all aliases
+shows working DIR
+pwd
+
+`cd`
+current DIR
+
+list files in DIR
+`ls`
+
+
+MAKE NEW DIR
+`mkdir`
+`
+removes empty DIR
+`rmdir`
+
+ removes file from system
+`rm -r (file)`
+
+shows all aliases
+`alias`
 
