@@ -7,7 +7,7 @@
 **Get Whois Info On A Website**
 whois (ip/host)
 
-**Webcam Viewer **
+**Webcam Viewer**
 `kamoso`
 
 **Trace IP**
