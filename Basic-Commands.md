@@ -16,4 +16,4 @@ whois (ip/host)
 **`trace -m `**
 
 **Targets IP**
-**`trace -t (TARGETS IP)`**
+`trace -t (TARGETS IP)`
