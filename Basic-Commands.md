@@ -32,11 +32,14 @@ list files in DIR
 MAKE NEW DIR
 `mkdir`
 `
+
 removes empty DIR
 `rmdir`
 
+
  removes file from system
 `rm -r (file)`
+
 
 shows all aliases
 `alias`
