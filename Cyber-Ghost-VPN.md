@@ -1,6 +1,6 @@
 
-To Connect Quick
-sudo cyberghostvpn --traffic --country-code (country code) --connect 
+**### To Connect Quick**
+`**sudo cyberghostvpn --traffic --country-code (country code) --connect **`
 
 ### **to view list of country connections**
 **`sudo cyberghostvpn --traffic --country-code`**
