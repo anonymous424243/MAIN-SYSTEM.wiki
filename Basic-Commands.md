@@ -17,3 +17,13 @@ whois (ip/host)
 
 **Targets IP**
 `trace -t (TARGETS IP)`
+
+
+`pwd` - shows working DIR
+`cd` - current DIR
+`ls`- list files in DIR
+`mkdir`- MAKE NEW DIR
+`rmdir`- removes empty DIR
+`rm -r` (file)- removes file from system
+`alias`- shows all aliases
+
