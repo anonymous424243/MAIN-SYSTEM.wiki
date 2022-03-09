@@ -19,13 +19,13 @@ whois (ip/host)
 `trace -t (TARGETS IP)`
 
 
-shows working DIR
-pwd
+### shows working DIR
+`pwd`
 
 `cd`
-current DIR
+### current DIR
 
-list files in DIR
+### list files in DIR
 `ls`
 
 
