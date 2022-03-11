@@ -46,3 +46,15 @@ whois (ip/host)
 
 ### Test Network Speed
 `speedtest`
+
+### wiki search 
+`wikit (word)`
+
+### download file 
+`wget (file url)`
+
+### View Website in terminal 
+`lynx (website)`
+
+### To View Drive Infomation
+`pydf`
