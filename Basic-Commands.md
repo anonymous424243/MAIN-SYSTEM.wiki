@@ -5,7 +5,7 @@
 `maps`
 
 ### Get Whois Info On A Website
-whois (ip/host)
+`whois (ip/host)`
 
 ### Webcam Viewer
 `kamoso`
