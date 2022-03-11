@@ -58,3 +58,7 @@ whois (ip/host)
 
 ### To View Drive Infomation
 `pydf`
+
+### Calculator 
+`calc (sum)`
+
