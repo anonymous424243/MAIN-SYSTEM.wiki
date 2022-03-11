@@ -6,3 +6,12 @@
 
 ### Find Dup Files
 `rdfind /home/user`
+
+### replace them with hard links.
+`sudo rdfind -makehardlinks true /home/`
+
+Delete the duplicates
+`sudo rdfind -deleteduplicates true /home/`
+
+### Man Pages
+man rdfind 
