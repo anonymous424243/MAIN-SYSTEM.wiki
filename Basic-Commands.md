@@ -65,3 +65,7 @@
 
 ### send desktop notifcation 
 ` notify-send 'Title of the message' 'Text of the message'`
+
+### CALANDER 
+`calcurse`
+
