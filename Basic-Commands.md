@@ -44,3 +44,5 @@ removes empty DIR
 shows all aliases
 `alias`
 
+### Test Network Speed
+`speedtest`
