@@ -56,6 +56,8 @@ whois (ip/host)
 ### View Website in terminal 
 `lynx (website)`
 
+`links (website)`
+
 ### To View Drive Infomation
 `pydf`
 
