@@ -10,10 +10,10 @@ whois (ip/host)
 **Webcam Viewer**
 `kamoso`
 
-**Trace IP**
+### Trace IP
 
 **My IP**
-**`trace -m `**
+`trace -m `
 
 **Targets IP**
 `trace -t (TARGETS IP)`
@@ -29,19 +29,19 @@ whois (ip/host)
 `ls`
 
 
-MAKE NEW DIR
+### MAKE NEW DIR
 `mkdir`
 `
 
-removes empty DIR
+### removes empty DIR
 `rmdir`
 
 
- removes file from system
+ ### removes file from system
 `rm -r (file)`
 
 
-shows all aliases
+### shows all aliases
 `alias`
 
 ### Test Network Speed
