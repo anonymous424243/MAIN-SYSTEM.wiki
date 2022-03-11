@@ -18,12 +18,11 @@
 **Targets IP**
 `trace -t (TARGETS IP)`
 
-
 ### shows working DIR
 `pwd`
-
-`cd`
 ### current DIR
+`cd`
+
 
 ### list files in DIR
 `ls`
