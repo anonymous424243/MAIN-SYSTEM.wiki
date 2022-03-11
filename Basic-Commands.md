@@ -64,3 +64,5 @@ whois (ip/host)
 ### Calculator 
 `calc (sum)`
 
+### send desktop notifcation 
+` notify-send 'Title of the message' 'Text of the message'`
