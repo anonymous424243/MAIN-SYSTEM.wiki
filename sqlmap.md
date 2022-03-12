@@ -13,3 +13,6 @@ Uniscan got a text or CLI based scanner and a Graphical interface. You can use e
 
 ### scan website
 `uniscan -u (URL) -qd`
+
+### full scan 
+`uniscan -u (website) -bqdw`
