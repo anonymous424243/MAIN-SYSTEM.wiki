@@ -23,7 +23,8 @@
 ### To Start Proxychains Add
 `proxychains` at the start of your command
 
-
+# change mac address 
+`easymacchanger`
 
 # default name server
 `nameserver 8.8.8.8`
