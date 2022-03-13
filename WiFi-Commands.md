@@ -23,4 +23,6 @@
 # scan network for devices
 `sudo arp-scan --interface=(INTERFACE) --localnet`
 
- 
+
+# check ips connected to linux server 
+ `netstat -ntu|awk '{print }'|cut -d: -f1 -s|sort|uniq -c|sort -nk1 -r`
