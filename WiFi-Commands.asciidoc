@@ -37,3 +37,10 @@
 
 # check ips connected to linux server 
  `netstat -ntu|awk '{print }'|cut -d: -f1 -s|sort|uniq -c|sort -nk1 -r`
+
+# trace IP
+### trace my IP
+`trace -m `
+
+### trace taget ip 
+`trace -t (ip address)`
