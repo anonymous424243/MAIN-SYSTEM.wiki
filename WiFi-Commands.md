@@ -17,3 +17,5 @@
 ### Connect using wireguard
 `sudo cyberghostvpn --country-code --wireguard --connect`
 
+## default name server
+`nameserver 8.8.8.8`
