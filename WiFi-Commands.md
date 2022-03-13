@@ -1,5 +1,3 @@
-# WiFi
-
 # CYBER GHOST
 ### To Connect Quick
 `sudo cyberghostvpn --traffic --country-code (country code) --connect`
