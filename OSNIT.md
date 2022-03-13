@@ -80,4 +80,8 @@ twint -s (word)
 ### scan a website 
 `whois (website)`
 
-
+# trace IP
+### trace my IP
+`trace -m `
+### trace targets IP
+`trace -t (IP ADDRESS)`
