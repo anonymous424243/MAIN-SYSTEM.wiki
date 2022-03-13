@@ -79,3 +79,5 @@
   `lists      List of codes of various competitions`
   `config     Change configuration and defaults`
 
+# is-up
+`is-up --help`
