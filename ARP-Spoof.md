@@ -3,7 +3,3 @@ arpspoof redirects packets from a target host (or all hosts) on the LAN intended
 ### To Start ARPSPOOF
 `sudo arpspoof -h`
 
-### scan network for devices
-`sudo arp-scan --interface=(INTERFACE) --localnet`
-
-
