@@ -69,3 +69,13 @@
 ### CALANDER 
 `calcurse`
 
+### check football scores 
+`football <command>`
+
+`Commands:`
+  `scores     Get scores of past and live fixtures`
+  `fixtures   Get upcoming and past fixtures of a league and team`
+  `standings  Get standings of particular league`
+  `lists      List of codes of various competitions`
+  `config     Change configuration and defaults`
+
