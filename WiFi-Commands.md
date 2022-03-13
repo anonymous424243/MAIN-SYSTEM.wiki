@@ -19,3 +19,8 @@
 
 # default name server
 `nameserver 8.8.8.8`
+
+# scan network for devices
+`sudo arp-scan --interface=(INTERFACE) --localnet`
+
+ 
