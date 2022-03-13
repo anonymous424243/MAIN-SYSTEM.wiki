@@ -9,3 +9,7 @@
 
 ### To Clone A Website
 `httrack http://SITE_URL -O LOCALDIRECTORY`
+
+# whatweb
+### To Scan Website With Whatweb
+`sudo whatweb (website)`
