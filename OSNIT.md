@@ -71,3 +71,8 @@ twint -s (word)
 
 ### Resume a search starting from the last saved scroll-id.
 `twint -u username --resume resume_file.txt `
+
+# sherlock
+### scan username 
+`sherlock username`
+
