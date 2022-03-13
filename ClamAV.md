@@ -4,7 +4,7 @@
 ### Scan all files recursively in a specific directory
 `clamscan -r path/to/directory`
 
-### Find Dup Files
+# Find Dup Files
 `rdfind /home/user`
 
 ### replace them with hard links.
