@@ -17,6 +17,14 @@
 ### Connect using wireguard
 `sudo cyberghostvpn --country-code --wireguard --connect`
 
+# proxychains
+**ProxyChains is a tool that forces any TCP connection made by any given application to go through proxies like TOR or any other SOCKS4, SOCKS5 or HTTP proxies. It is an open-source project for GNU/Linux systems. Essentially, you can use ProxyChains to run any program through a proxy server.**
+
+### To Start Proxychains Add
+`proxychains` at the start of your command
+
+
+
 # default name server
 `nameserver 8.8.8.8`
 
