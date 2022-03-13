@@ -76,6 +76,8 @@ twint -s (word)
 ### scan username 
 `sherlock username`
 
-
+# whois
+### scan a website 
+`whois (website)`
 
 
