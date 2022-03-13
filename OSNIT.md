@@ -1,6 +1,4 @@
 # phoneinfoga
-### TO START PHONEINFOGA
-`phoneinfoga`
 ### to scan a phone number
 `phoneinfoga scan -n (phone number)
 
@@ -12,3 +10,64 @@
 `phoneinfoga serve -p 8080`
 ### server address
 `http://localhost:8080/`
+
+# twint 
+### Scrape all the Tweets of a user (doesn't include retweets but includes replies).
+`twint -u username`
+
+### Scrape all Tweets from the user's timeline containing pineapple.
+`twint -u username -s (word)`
+
+### Collect every Tweet containing pineapple from everyone's Tweets.
+twint -s (word)
+
+### Collect Tweets that were tweeted before 2014.
+`twint -u username --year 2014 `
+
+### Collect Tweets that were tweeted since 2015-12-20 20:30:15.
+`twint -u username --since YYYY-MM-DD HH:MM:SS`
+
+### Scrape Tweets and save to file.txt
+`twint -u username -o file.txt`
+
+### Scrape Tweets and save as a csv file.
+`twint -u username -o file.csv --csv `
+
+### Show Tweets that might have phone numbers or email addresses.
+`twint -u username --email --phone`
+
+### Display Tweets by verified users that Tweeted about Donald Trump.
+`twint -s "Donald Trump" --verified`
+
+### Scrape Tweets from a radius of 1km around a place in Paris and export them to a csv file.
+`twint -g="48.880048,2.385939,1km" -o file.csv --csv `
+
+### Output Tweets to Elasticsearch
+`twint -u username -es localhost:9200 `
+
+### Scrape Tweets and save as a json file.
+`twint -u username -o file.json --json `
+
+### Save Tweets to a SQLite database.
+`twint -u username --database tweets.db `
+
+### Scrape a Twitter user's followers.
+`twint -u username --followers `
+
+### Scrape who a Twitter user follows.
+`twint -u username --following `
+
+### Collect all the Tweets a user has favorited (gathers ~3200 tweet).
+`twint -u username --favorites `
+
+### Collect full user information a person follows
+`twint -u username --following --user-full `
+
+### Use an effective method to gather Tweets from a user's profile (Gathers ~3200 Tweets, including retweets & replies).
+`twint -u username --timeline `
+
+### Use a quick method to gather the last 900 Tweets (that includes retweets) from a user's profile.
+`twint -u username --retweets `
+
+### Resume a search starting from the last saved scroll-id.
+`twint -u username --resume resume_file.txt `
