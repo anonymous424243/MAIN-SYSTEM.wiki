@@ -100,6 +100,8 @@
 
 ### Delete the duplicates 
 `sudo rdfind -deleteduplicates true /home/`
+### delete empty files
+`sudo find . -type f -empty -print -delete`
 
 # vtop
 
