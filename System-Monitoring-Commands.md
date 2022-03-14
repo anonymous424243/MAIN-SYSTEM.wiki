@@ -118,3 +118,9 @@
 **To View Drive Infomation**
 
 `pydf`
+
+# speedtest
+
+**test network speed**
+
+`speedtest`
