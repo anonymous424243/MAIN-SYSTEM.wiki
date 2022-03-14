@@ -88,3 +88,15 @@
 
 ### start gui
 `clamtk`
+
+# find dup files
+
+**Rdfind is a command line tool that finds duplicate files. It is useful for compressing backup directories or just finding duplicate files.**
+
+`rdfind /home/user`
+
+### replace them with hard links.
+`sudo rdfind -makehardlinks true /home/`
+
+### Delete the duplicates 
+`sudo rdfind -deleteduplicates true /home/`
