@@ -58,3 +58,17 @@
 
 `sudo iftop`
 
+# ss
+
+**ss command is a tool that is used for displaying network socket related information on a Linux system. The tool displays more detailed information that the netstat command which is used for displaying active socket connections.**
+
+`sudo ss`
+
+# ifconfig
+
+**You can use the ifconfig command to assign an address to a network interface and to configure or display the current network interface configuration information. The ifconfig command must be used at system startup to define the network address of each interface present on a system.**
+
+`ifconfig`
+
+
+
