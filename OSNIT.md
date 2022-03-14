@@ -88,3 +88,15 @@ twint -s (word)
 
 # is-up
 `is-up (website)`
+
+# cmseek
+
+**CMSeeK is a security scanner for content management systems (CMS). It can perform a wide range of functions starting from the detection of the CMS, up to vulnerability scanning. The tool claims to support over 100 different CMS tools, with extensive support for the commonly used ones like Drupal, Joomla, and WordPress.**
+
+`sudo cmseek -u (website)`
+
+# whatweb
+
+**WhatWeb identifies websites. It recognises web technologies including content management systems (CMS), blogging platforms, statistic/analytics packages, JavaScript libraries, web servers, and embedded devices. WhatWeb has over 900 plugins, each to recognise something different.**
+
+`whatweb (website)`
