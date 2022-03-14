@@ -100,3 +100,16 @@
 
 ### Delete the duplicates 
 `sudo rdfind -deleteduplicates true /home/`
+
+### vtop
+
+**A graphical activity monitor for the command line.**
+
+`vtop`
+
+
+### bashtop
+
+**Resource monitor that shows usage and stats for processor, memory, disks, network and processes.**
+
+`bashtop`
