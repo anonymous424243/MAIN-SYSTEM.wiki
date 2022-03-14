@@ -70,5 +70,8 @@
 
 `ifconfig`
 
+# iwconfig
 
+**iwconfig is similar to ifconfig, but is dedicated to wireless networking interfaces. It is used to set the parameters of the network interface which are specific to the wireless operation (eg. frequency, SSID).**
 
+`iwconfig`
