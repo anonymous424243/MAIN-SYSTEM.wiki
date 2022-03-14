@@ -128,3 +128,19 @@ twint -s (word)
 
 `hping3 domain or IP -parameter`
 
+# google dorking  
+
+**Google hacking, also named Google dorking, is a hacker technique that uses Google Search and other Google applications to find security holes in the configuration and computer code that websites are using. Google dorking could also be used for OSINT.**
+
+### Search for documents on popular clouds
+
+`site:drive.google.com <searchterm>`
+
+`site:dl.dropbox.com <searchterm>`
+
+`site:s3.amazonaws.com <searchterm>`
+
+`site:onedrive.live.com <searchterm>`
+
+`site:cryptome.org <searchterm>`
+
