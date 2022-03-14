@@ -75,3 +75,16 @@
 **iwconfig is similar to ifconfig, but is dedicated to wireless networking interfaces. It is used to set the parameters of the network interface which are specific to the wireless operation (eg. frequency, SSID).**
 
 `iwconfig`
+
+# clamav
+
+**Clam AntiVirus is a free, open-source, cross-platfom antimalware toolkit able to detect many types of malware, including viruses. It was developed for Unix and has third party versions available for AIX, BSD, HP-UX, Linux, macOS, OpenVMS, OSF and Solaris.**
+
+### To Scan A File
+`clamscan path/to/file`
+
+### Scan all files recursively in a specific directory
+`clamscan -r path/to/directory`
+
+### start gui
+`clamtk`
