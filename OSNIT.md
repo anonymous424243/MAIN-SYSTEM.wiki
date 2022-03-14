@@ -85,3 +85,6 @@ twint -s (word)
 `trace -m `
 ### trace targets IP
 `trace -t (IP ADDRESS)`
+
+# is-up
+`is-up (website)`
