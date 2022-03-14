@@ -6,6 +6,7 @@
 **Unlike top, htop provides the full list of running processes instead of the top resource-consuming ones. Htop can display processes as a tree and uses color to provide resource-usage statistics.**
 
 `htop`
+
 `top`
 
 
