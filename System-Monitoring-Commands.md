@@ -51,3 +51,10 @@
 **Nmon is a fully interactive performance monitoring command-line utility tool for Linux. It is a benchmark tool that displays performance about the CPU, MEMORY, NETWORK, DISKS, FILE SYSTEM, NFS, TOP PROCESSES, RESOURCES, AND POWER MICRO-PARTITION.**
 
 `nmon`
+
+# iftop
+
+**iftop is a free software command-line system monitor tool that produces a frequently updated list of network connections.[2] By default, the connections are ordered by bandwidth usage, with only the "top" bandwidth consumers shown.**
+
+`sudo iftop`
+
