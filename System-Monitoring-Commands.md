@@ -126,3 +126,8 @@
 **test network speed**
 
 `speedtest`
+
+# ncdu
+**The NCurses Disk Usage (ncdu) tool provides similar results to du but in a curses-based, interactive interface that focuses on the directories that consume most of your disk space.**
+
+`ncdu `
