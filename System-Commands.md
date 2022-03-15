@@ -24,3 +24,10 @@
 ### shows all aliases
 `alias`
 
+
+# change mouse scroll speed
+
+`sudo apt-get install imwheel`
+
+`bash <(curl -s http://www.nicknorton.net/mousewheel.sh)`
+
